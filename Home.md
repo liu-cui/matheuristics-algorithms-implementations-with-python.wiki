@@ -1,14 +1,6 @@
 Welcome to the matheuristics-algorithms-implementations-with-python wiki!
 
 # Travelling salesman problem
-with $$\alpha$$ and $$\beta$$
+- symmetric: $c_{ij}=c_{ji}$
+- asymmetric: $c_{ij}\neq c_{ji}$
 
-with $\alpha$ and $\beta$
-
-$\sum_{i=0}^N{X_i}$
-
-# problem
-
-# experiment
-
-# conclusion
